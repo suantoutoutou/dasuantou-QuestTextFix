@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <Authors>suantoutoutou</Authors>
+    <Description>Missing Chinese and English quest text for SPT 5.0.0</Description>
+  </PropertyGroup>
+  <ItemGroup><InternalsVisibleTo Include="QuestTextTests" /></ItemGroup>
+</Project>
