@@ -5,6 +5,16 @@ using SPTarkov.Server.Core.Utils;
 using SPTarkov.Server.Core.Utils.Json;
 using Suantou.QuestTextFix;
 
+// Guard against accidentally requiring only the original patch release.
+var releaseMetadata = new Suantou.QuestTextFix.Metadata();
+foreach (var target in new[] { "5.0.0", "5.0.1" })
+    if (!releaseMetadata.SptVersion.IsSatisfied(new SemanticVersioning.Version(target), true))
+        throw new InvalidDataException($"Expected SPT {target} to be supported");
+foreach (var target in new[] { "4.1.7", "5.1.0" })
+    if (releaseMetadata.SptVersion.IsSatisfied(new SemanticVersioning.Version(target), true))
+        throw new InvalidDataException($"Unexpected SPT {target} compatibility");
+
+
 int checks = 0;
 void Check(bool result, string label)
 {
@@ -26,7 +36,7 @@ var before = db.ToDictionary(x=>x.Key,x=>codec.Serialize(x.Value,false)!);
 Check(Repair.Apply(db.Values,cfg with {Enabled=false})==default, "disabled");
 Check(db.All(kv=>before[kv.Key]==codec.Serialize(kv.Value,false)), "disabled mutated database");
 var actual=Repair.Apply(db.Values,cfg);
-Check(actual==new Report(5,17,17,1,0,0), $"unexpected stock SPT 5.0.0 counts {actual}");
+Check(actual==new Report(5,17,17,1,0,0), $"unexpected stock SPT 5.0.x counts {actual}");
 const string sideHustle = "6ac4c42976842fabb501d5b8";
 int touched=0;
 foreach (var (id,quest) in db)

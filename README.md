@@ -1,8 +1,10 @@
-# 蒜头任务文本修复 · Quest Text Fix 1.0.0
+# 蒜头任务文本修复 · Quest Text Fix 1.0.1
 
-[下载玩家包](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/download/v1.0.0/dasuantou-QuestTextFix-1.0.0.zip) · [本版完整源码](https://github.com/suantoutoutou/dasuantou-QuestTextFix/tree/v1.0.0) · [发布记录与 SHA-256](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/tag/v1.0.0)
+**1.0.1** 支持 SPT 5.0.0 和 5.0.1。只调整版本兼容范围，玩法和默认设置不变。请关闭服务端后替换旧 DLL，保留自定义配置。
 
-适用 SPT 5.0.0。仅需安装在服务端，支持纯单机。使用 Fika 时只装在实际运行 SPT 服务端的机器上。无需 SpecialServer、竞技场任务转换器或客户端插件。
+[下载玩家包](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/download/v1.0.1/dasuantou-QuestTextFix-1.0.1.zip) · [本版完整源码](https://github.com/suantoutoutou/dasuantou-QuestTextFix/tree/v1.0.1) · [发布记录与 SHA-256](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/tag/v1.0.1)
+
+适用 SPT 5.0.x。仅需安装在服务端，支持纯单机。使用 Fika 时只装在实际运行 SPT 服务端的机器上。无需 SpecialServer、竞技场任务转换器或客户端插件。
 
 [English](README.en.md) · [测试范围](TESTING.md) · [许可全文](LICENSE.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
@@ -23,7 +25,7 @@
 ## 安装
 
 1. 退出游戏并停服。首次使用可先备份存档，升级前备份已有配置。
-2. 将 `dasuantou-QuestTextFix-1.0.0.zip` 解压到包含 `SPT_Runtime` 的游戏根目录。确认 `SPT_Runtime/user/mods/Suantou.QuestTextFix/` 内直接放有 `Suantou.QuestTextFix.dll` 和 `config.json`。
+2. 将 `dasuantou-QuestTextFix-1.0.1.zip` 解压到包含 `SPT_Runtime` 的游戏根目录。确认 `SPT_Runtime/user/mods/Suantou.QuestTextFix/` 内直接放有 `Suantou.QuestTextFix.dll` 和 `config.json`。
 3. 如使用旧版特制服，请先看下节。启动服务端，查找 `[Suantou.QuestTextFix] Active.`。本次原始库测试结果为 `Repaired 5 quests, 34 fields (ch=17, en=17).` 和 `English fallback=1`。已有翻译或自定义数据库会改变数字。
 4. 重启客户端查看任务。卸载时停服并将整个 `Suantou.QuestTextFix` 文件夹移出 mods。重启后使用原数据库及其他模组提供的文本。
 
@@ -52,4 +54,4 @@
 
 ## 源码与许可
 
-作者 suantoutoutou（蒜头）。对应源码包为 `dasuantou-QuestTextFix-1.0.0-Source.zip`。原创部分采用 Suantou.QuestTextFix License 1.0，中文为准。公开发布修改版须同步以相同许可免费公开完整对应源码，其他条款以包内全文为准。[下载 v1.0.0 对应源码包](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/download/v1.0.0/dasuantou-QuestTextFix-1.0.0-Source.zip)。
+作者 suantoutoutou（蒜头）。对应源码包为 `dasuantou-QuestTextFix-1.0.1-Source.zip`。原创部分采用 Suantou.QuestTextFix License 1.0，中文为准。公开发布修改版须同步以相同许可免费公开完整对应源码，其他条款以包内全文为准。[下载 v1.0.1 对应源码包](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/download/v1.0.1/dasuantou-QuestTextFix-1.0.1-Source.zip)。

@@ -1,8 +1,10 @@
-# Quest Text Fix 1.0.0
+# Quest Text Fix 1.0.1
 
-[Download the player ZIP](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/download/v1.0.0/dasuantou-QuestTextFix-1.0.0.zip) · [Source for v1.0.0](https://github.com/suantoutoutou/dasuantou-QuestTextFix/tree/v1.0.0) · [Release notes and SHA-256](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/tag/v1.0.0)
+**1.0.1** supports SPT 5.0.0 and 5.0.1. This patch changes the version check only. Stop the server and replace the old DLL. Keep any existing custom settings. Gameplay and defaults are unchanged.
 
-A standalone server mod for SPT 5.0.0 by suantoutoutou. [简体中文](README.md) · [Test coverage](TESTING.md) · [License](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Download the player ZIP](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/download/v1.0.1/dasuantou-QuestTextFix-1.0.1.zip) · [Source for v1.0.1](https://github.com/suantoutoutou/dasuantou-QuestTextFix/tree/v1.0.1) · [Release notes and SHA-256](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/tag/v1.0.1)
+
+A standalone server mod for SPT 5.0.x by suantoutoutou. [简体中文](README.md) · [Test coverage](TESTING.md) · [License](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 It fills blank Simplified Chinese and English fields in Gaming Journalist parts 1–3 and Friend from Norvinsk – Alternative Solutions (titles, descriptions, success messages and objectives), plus the title of Blue Fire – Part 4. The mod compares each Russian field in your local database with a stored fingerprint before applying its translation. Existing nonblank text wins.
 
@@ -23,4 +25,4 @@ SpecialServer runs first. If it has already filled the translations, a result of
 
 All three switches default to true. Keep all keys in this mod's config.json and restart after editing. Set `Enabled` to false to disable this mod, `RepairMissingRussianQuestText` to false to turn off the five curated fixes, or `FillMissingChineseFromEnglish` to false to avoid English fallback. Invalid settings prevent activation. See the server log for details.
 
-[Download the matching source archive](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/download/v1.0.0/dasuantou-QuestTextFix-1.0.0-Source.zip). Public modifications require free access to their complete corresponding source under the same Suantou.QuestTextFix License 1.0. The Chinese text governs.
+[Download the matching source archive](https://github.com/suantoutoutou/dasuantou-QuestTextFix/releases/download/v1.0.1/dasuantou-QuestTextFix-1.0.1-Source.zip). Public modifications require free access to their complete corresponding source under the same Suantou.QuestTextFix License 1.0. The Chinese text governs.

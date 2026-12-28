@@ -1,4 +1,4 @@
-# Build and verify · 1.0.0
+# Build and verify · 1.0.1
 
 Use the .NET 10 SDK, Python 3.10 or newer and a local SPT 5.0.0 installation. Extract the source to a clean directory outside the game. From the extracted root run the following command, replacing the example path with your own SPT_Runtime directory.
 
@@ -13,3 +13,7 @@ The dist directory contains the player ZIP, matching source ZIP and SHA256.txt. 
 ## 中文
 
 需要 .NET 10 SDK、Python 3.10 或更高版本和本机 SPT 5.0.0。将源码解压至游戏目录外，按上面的命令替换实际路径后执行。使用未经修改的 5.0.0 任务库进行离线回归测试。输出文件位于 dist，脚本不会安装模组、启动服务器或修改游戏目录。
+
+Build the distribution DLL against 5.0.0 to keep the minimum assembly reference at 5.0.0. Run the same tests against a separate 5.0.1 runtime for patch compatibility.
+
+分发版使用 5.0.0 编译，以便两个版本都能加载。可在独立副本使用 5.0.1 运行相同的测试。

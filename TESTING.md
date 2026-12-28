@@ -1,3 +1,9 @@
+# 1.0.1 · SPT 5.0.x
+
+版本范围改为 `~5.0.0`，覆盖 5.0.0 和 5.0.1。自动测试同时检查不接受 4.1.7 和 5.1.0。下方保留 1.0.0 的测试记录供参考。
+
+The compatibility tests accept SPT 5.0.0 and 5.0.1 and reject 4.1.7 and 5.1.0. The original 1.0.0 test notes follow.
+
 # Quest Text Fix 1.0.0 · 测试记录
 
 测试日期为 2026-12-27。使用本机 SPT 5.0.0 数据库副本和独立的本地服务端。测试未连接正式服，未读取或写入真人存档。
